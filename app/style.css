@@ -1,0 +1,31 @@
+*{box-sizing:border-box}
+body{background:#f4f6f3;color:#162e29;font:16px/1.5 Arial,sans-serif;margin:0}
+main{width:min(1100px,92%);margin:auto;padding-bottom:60px}
+header,article>div,aside>div{display:flex;justify-content:space-between;align-items:center}
+header{padding:22px 0;border-bottom:1px solid #ccd6d0;margin-bottom:45px}
+strong{font-size:22px;letter-spacing:-1px}
+i{color:#087555;font-style:normal}
+small{font: bold 12px monospace;color:#126954}
+h1{font-size:clamp(34px,5vw,58px);letter-spacing:-.055em;margin:8px 0;line-height:1.1}
+p{color:#53645d;margin:12px 0 32px}
+.grid,.form{display:grid;grid-template-columns:1.65fr 1fr;gap:24px;align-items:start}
+article,aside{background:white;padding:26px;border-radius:20px;border:1px solid #dce4df;margin-bottom:16px}
+.form{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:20px 0}
+label,footer{font-size:14px;font-weight:bold}
+input,select,button{display:block;width:100%;padding:11px;border-radius:9px;border:1px solid #b8c8be;font:16px Arial;background:white;color:inherit;margin-top:5px}
+input:invalid{border-color:#be4537}
+button{cursor:pointer;width:auto;margin:0;color:#146248}
+.add{background:#125e49;color:white;width:100%;padding:16px}
+aside{background:#10382f;color:white;position:sticky;top:20px;min-width:0}
+aside small{color:#b0f6cb}
+h2{font-size:42px;letter-spacing:-2px;overflow-wrap:anywhere;margin:8px 0}
+.bar{background:#b3a6fb;border-radius:10px;overflow:hidden;height:10px;margin:20px 0}
+.bar div{background:#87eeaf;height:100%}
+span:before{content:'●';color:#87eeaf;margin-right:8px}
+div:nth-of-type(3)>span:before{color:#b3a6fb}
+aside>div{margin:12px 0;flex-wrap:wrap}
+hr{border:0;border-top:1px solid #467265;margin:24px 0}
+details,aside p{font-size:14px;color:#d5e9df;margin:22px 0 0}
+summary{cursor:pointer}
+@media(max-width:800px){.grid{grid-template-columns:100%}header small{max-width:110px;text-align:right}aside{position:static}}
+@media(max-width:500px){.form{grid-template-columns:100%}article,aside{padding:18px}}
