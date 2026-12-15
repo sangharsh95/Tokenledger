@@ -60,3 +60,29 @@ Windows Command Prompt syntax.
 **Tomorrow:** Implement AI-powered natural language
 workload extraction with schema validation, error
 handling and manual fallback.
+
+## Day 4 — [Actual Date]
+
+**Hours worked:** 3 (estimated)
+
+**Shipped today:** Integrated Gemini AI for natural
+language workload extraction, Supabase database
+connectivity, structured JSON validation, inferred
+field highlighting, manual fallback and API usage
+protection. Successfully tested live AI extraction
+and passed all 32 automated tests.
+
+**Learned:** Understood server-side API integration,
+secure environment variable management, structured
+AI responses, database functions and rate limiting.
+
+**Stuck on:** Understanding the Supabase configuration
+process, identifying the correct API credentials and
+connecting the database to the application. Resolved
+this by configuring the environment variables,
+executing the SQL script and testing the live AI
+extraction workflow.
+
+**Tomorrow:** Implement lead capture, report storage,
+transactional emails, public report sharing and
+deployment.

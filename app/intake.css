@@ -1,0 +1,11 @@
+.intake{background:#e5f3eb;border:1px solid #bfdccc;border-radius:18px;padding:22px;margin:0 0 24px}
+.intake textarea{width:100%;resize:vertical;border:1px solid #9ebdab;background:white;color:#17352a;border-radius:10px;padding:14px;margin:8px 0;font:16px/1.5 Arial}
+.intake small{font:14px/1.5 Arial;color:#345447}
+.intake .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
+.intake button.primary{background:#115d47;color:white}
+.intake button:disabled{opacity:.65;cursor:default}
+.intake p{margin:14px 0 0;color:#244a39}
+.intake p:empty{margin:0}
+.intake fieldset{background:white;border:1px solid #bcd6ca;border-radius:12px;min-width:0;margin:18px 0;padding:12px 16px}
+.intake legend{font-weight:bold;background:#e5f3eb;padding:4px 10px;border-radius:6px}
+.intake em{display:inline-block;font:12px Arial;background:#ffe9b7;color:#673e00;border-radius:6px;padding:3px 6px}

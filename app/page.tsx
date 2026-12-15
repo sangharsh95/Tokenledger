@@ -1,4 +1,6 @@
 'use client'
+import IntakePanel from './IntakePanel'
+import './intake.css'
 import {useEffect,useState} from 'react'
 import {sample,keys,options,cost,restore} from './engine'
 import {catalog,rates,tier} from './catalog'
@@ -41,6 +43,7 @@ export default function Home(){
     <small>METERLINE &nbsp; / &nbsp; API COST CALCULATOR</small>
     <h1>What does your AI cost?</h1>
     <p>Choose a model to load its published rates, or enter custom prices from your bill. The starting example uses fictional rates.</p>
+    <IntakePanel apply={next=>{set(next);setCommit(false)}}/>
     <div className="grid"><section>
       {lines.map((row,i)=>{
         const {model,price}=quotes[i]

@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "tsx --test engine.test.mjs catalog.test.mjs optimizer.test.mjs",
+    "test": "tsx --test engine.test.mjs catalog.test.mjs optimizer.test.mjs intake.test.mjs",
     "dev": "next dev",
     "build": "next build --webpack",
     "typecheck": "tsc --noEmit"
