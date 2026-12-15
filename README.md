@@ -1,45 +1,308 @@
-# Tokenledger • Day 1
+# Tokenledger — AI-Powered LLM Cost Optimizer
 
-A Next.js and TypeScript calculator for engineers checking monthly LLM spending. The example rates are fictional. Enter standard uncached rates from your bill for each workload. Changing provider does not fetch rates.
+![Next.js](https://img.shields.io/badge/Next.js-16-black)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-blue)
+![Supabase](https://img.shields.io/badge/Supabase-Database-green)
+![Deployment](https://img.shields.io/badge/Deployment-Vercel-black)
 
-## Windows quick start
+Tokenledger is an AI-powered web application that helps developers,
+engineering teams and startup founders understand and optimize their
+Large Language Model (LLM) API expenditure.
 
-Open the extracted ledger folder in VS Code. Use a terminal with Node 24 installed.
+It analyzes API workloads, compares model pricing, identifies potential
+cost-saving opportunities and generates shareable optimization reports.
 
-    npm ci
-    npm test
-    npm run dev
+## Live Project
 
-Visit http://localhost:3000. No API key is required. Stop with Ctrl+C. Run npm run build to check production compilation.
+- Live Website: https://tokenledger-sangharsh95.vercel.app/
+- GitHub Repository: https://github.com/sangharsh95/Tokenledger
+- GitHub Actions: https://github.com/sangharsh95/Tokenledger/actions
+- Demo Video: [Add your actual demo video URL]
 
-## Check your understanding
+## Problem Statement
 
-The example sends 48 million input and 12 million output tokens each month. At $2 and $8 per million respectively, each side costs $96. Try halving requests. You should see $96 total per month and $1,152 annually. Refresh to check persistence. Only use non-sensitive information because browser storage survives closing the page.
+Many organizations use expensive AI models for every task, including
+simple classification, summarization and data extraction.
 
-## First commit
+This increases operational expenditure and reduces profitability.
 
-Confirm your real release date and edit BUILD_LOG.md with actual time and observations before committing. Create an empty public GitHub repository without a README. Substitute its URL below.
+Tokenledger helps users identify opportunities to reduce expenditure
+while considering their workload quality requirements.
 
-    git init -b main
-    git add .
-    git status
-    git commit -m "feat: calculate monthly token costs across saved workloads"
-    git remote add origin YOUR_REPOSITORY_URL
-    git push -u origin main
+## Key Features
 
-Record genuine work each day, with commits on at least five calendar dates inside the assignment window. Disclose AI assistance in RETRO.md. This starter was generated with ChatGPT, including UI, calculation logic and tests.
+- AI-powered natural language workload extraction
+- Multiple workload management
+- Six AI provider integrations in the pricing catalog
+- Automatic model pricing selection
+- Monthly and annual cost estimation
+- Task-specific model recommendations
+- Prompt caching savings estimation
+- Batch processing optimization
+- Intelligent routing simulation
+- Committed-capacity discount simulation
+- Interactive savings visualization
+- Email report delivery
+- Public report sharing
+- Dynamic Open Graph preview images
+- Local browser persistence
+- API rate limiting
+- Manual fallback when AI extraction fails
+- Responsive user interface
 
-## Six-day plan
+## Supported AI Providers
 
-1. Run the calculator, test your own example, commit and recruit three API buyers.
-2. Verify official pricing for three current models at each of six providers. Record sources, dates, cache thresholds and batch rules. Define evidence-backed tiers by task. Conduct first interview.
-3. Compare replacement and routing as alternative scenarios. Apply eligible cache and batch rates to remaining traffic without overlap. Show a separate assumed 20% commitment scenario. Test for double counting. Conduct second interview.
-4. Add server-side Gemini intake, schema tests, inferred markers, review before calculation and manual fallback. Reserve a conservative maximum cost atomically before each request with a $5 daily ceiling. Finish third interview.
-5. Build ranked results and savings chart, conditional calls to action, Supabase persistence, private lead capture, email and public reports with dynamic social cards. Rate limit both endpoints. Deploy early.
-6. Verify CI, mobile Lighthouse, email delivery, public privacy and all required Markdown files against pages 5–7. Record demo, add screenshots and submit both URLs before the deadline.
+| Provider | Models in Catalog |
+|----------|-------------------|
+| OpenAI | 4 |
+| Anthropic | 4 |
+| Google Gemini | 3 |
+| Mistral | 3 |
+| DeepSeek | 2 |
+| Groq | 3 |
 
-## Interview guide
+The catalog contains 19 model entries, including a preview entry
+excluded from production recommendations.
 
-Invite three people who actually pay for LLM APIs for separate 10–15 minute calls. Ask permission to quote them and offer initials. Ask about the last bill, which task drove spend, what they tried, what quality loss would be unacceptable and what evidence would justify switching. Show the calculator after asking about their current process.
+## Technology Stack
 
-For each person record initials, role, company stage, monthly spend range, three exact quotes, a surprise and a concrete change to the product. Write 150–300 words each in CUSTOMER_CONVERSATIONS.md. Never invent quotations.
+| Technology | Purpose |
+|------------|---------|
+| Next.js | Full-stack web application |
+| React | User interface |
+| TypeScript | Type safety |
+| JavaScript | Report processing |
+| CSS | Responsive styling |
+| Gemini API | Natural language extraction |
+| Supabase | PostgreSQL database |
+| Resend | Transactional emails |
+| GitHub | Version control |
+| GitHub Actions | Continuous integration |
+| Vercel | Application deployment |
+| TSX | TypeScript test execution |
+
+## Screenshots
+
+### Workload Input
+
+![Workload Input](docs/workload.png)
+
+### AI Workload Extraction
+
+![AI Extraction](docs/review.png)
+
+### Cost Optimization Dashboard
+
+![Optimization Dashboard](docs/savings.png)
+
+## Installation
+
+### Prerequisites
+
+- Node.js 24 recommended
+- npm
+- Git
+- Supabase account for database features
+- Gemini API key for AI extraction
+- Resend account for email delivery
+
+### Clone the Repository
+
+```bash
+git clone https://github.com/sangharsh95/Tokenledger.git
+```
+
+### Navigate to the Project
+
+```bash
+cd Tokenledger
+```
+
+### Install Dependencies
+
+```bash
+npm ci
+```
+
+### Environment Configuration
+
+Create a file named `.env.local` in the project root.
+
+```env
+GEMINI_API_KEY=your_gemini_api_key
+SUPABASE_URL=your_supabase_project_url
+SUPABASE_SERVICE_ROLE_KEY=your_service_role_key
+RESEND_API_KEY=your_resend_api_key
+REPORT_FROM=Tokenledger <onboarding@resend.dev>
+SITE_URL=http://localhost:3000
+```
+
+Never commit actual API keys or environment files.
+
+### Database Configuration
+
+Open the Supabase SQL Editor and execute the following files.
+
+1. intake.sql
+2. reports.sql
+
+These scripts create the database structures and functions required
+for usage protection, report storage and lead management.
+
+### Start Development Server
+
+```bash
+npm run dev
+```
+
+Open http://localhost:3000 in your browser.
+
+### Run Automated Tests
+
+```bash
+npm test
+```
+
+### Type Checking
+
+```bash
+npm run typecheck
+```
+
+### Linting
+
+```bash
+npm run lint
+```
+
+### Production Build
+
+```bash
+npm run build
+```
+
+## Cost Calculation
+
+Monthly input cost:
+
+Input Cost = Requests × Input Tokens × Input Rate / 1,000,000
+
+Monthly output cost:
+
+Output Cost = Requests × Output Tokens × Output Rate / 1,000,000
+
+Total Monthly Cost = Input Cost + Output Cost
+
+Monthly Savings = Current Cost - Optimized Cost
+
+Annual Savings = Monthly Savings × 12
+
+## Optimization Strategies
+
+### Model Optimization
+
+Identifies less expensive model candidates that satisfy the selected
+task-specific quality requirement.
+
+### Prompt Caching
+
+Estimates potential savings from repeated input prefixes while
+considering cache reading and writing costs.
+
+### Batch Processing
+
+Estimates discounts for eligible requests that can tolerate delayed
+processing.
+
+### Intelligent Routing
+
+Simulates moving a portion of simpler requests to economical models
+while retaining complex requests on the original model.
+
+### Committed Capacity
+
+Simulates a 20% Meterline commitment discount on eligible remaining
+expenditure.
+
+## Decisions
+
+### 1. Next.js as the Application Framework
+
+Next.js provides frontend rendering, backend API routes and deployment
+support within one project. This reduced integration complexity and
+made it easier to protect credentials on the server.
+
+### 2. Deterministic Cost Calculations
+
+Financial calculations are implemented using deterministic application
+logic. This makes results reproducible, explainable and independently
+testable without relying on AI-generated arithmetic.
+
+### 3. Manual Input Alongside AI Extraction
+
+Natural language input improves usability, but external AI services can
+experience latency and availability problems. A manual input form
+ensures continuous access to the calculator.
+
+### 4. Supabase for Persistent Storage
+
+Supabase provides PostgreSQL storage, database functions and access
+control. It supports persistent report storage and coordinated API
+usage limits across application instances.
+
+### 5. Separate Public Reports and Private Contacts
+
+Public reports contain workload information and financial estimates.
+Contact information is stored separately to reduce accidental exposure
+of personal information.
+
+## Deployment
+
+The application is deployed using Vercel.
+
+1. Import the GitHub repository into Vercel.
+2. Select the Next.js framework.
+3. Configure the required environment variables.
+4. Set SITE_URL to the production website URL.
+5. Deploy the application.
+
+## Limitations
+
+- Optimization results are estimates.
+- Model quality classifications require workload-specific validation.
+- Pricing may change after the catalog is updated.
+- Cache hit rates and routing percentages are assumptions.
+- The commitment discount is a simulated business scenario.
+- The Resend testing domain restricts external email delivery.
+- Automated price monitoring is not currently implemented.
+
+## Additional Documentation
+
+- ARCHITECTURE.md
+- TESTS.md
+- PRICING_SOURCES.md
+- MODEL_TIERS.md
+- PROMPTS.md
+- BUILD_LOG.md
+- RETRO.md
+- GTM.md
+- UNIT_ECONOMICS.md
+- CUSTOMER_CONVERSATIONS.md
+- LANDING_COPY.md
+- METRICS.md
+
+## Author
+
+Sangharsh Singh Yadav
+
+B.Tech – Computer Science and Engineering
+
+GitHub: https://github.com/sangharsh95
+
+## Disclaimer
+
+Meterline is a fictional company created for the Credex Web Development
+Internship Assignment.
+
+All financial recommendations are illustrative estimates and should be
+validated against actual provider invoices and workload requirements.
