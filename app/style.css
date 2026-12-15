@@ -29,3 +29,9 @@ details,aside p{font-size:14px;color:#d5e9df;margin:22px 0 0}
 summary{cursor:pointer}
 @media(max-width:800px){.grid{grid-template-columns:100%}header small{max-width:110px;text-align:right}aside{position:static}}
 @media(max-width:500px){.form{grid-template-columns:100%}article,aside{padding:18px}}
+.rates{display:grid;gap:8px;padding:16px;border-radius:12px;background:#e8f6ef;color:#164736;font-size:14px;margin:18px 0}
+.rates a{color:#095947}
+.rates select{margin-bottom:6px}
+input:read-only{background:#eef2ef}
+footer{margin-top:14px}
+section,.form label{min-width:0}
