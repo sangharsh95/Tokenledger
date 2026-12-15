@@ -11,7 +11,7 @@ export default function IntakePanel({apply}:{apply:(lines:ReturnType<typeof toLi
   setBusy(true);say('Reading your description…')
   try{
    const response=await fetch('/api/intake',{method:'POST',headers:{'Content-Type':'application/json'},
-    body:JSON.stringify({text}),signal:AbortSignal.timeout(18000)})
+    body:JSON.stringify({text}),signal:AbortSignal.timeout(40000)})
    const data=await response.json()
    if(!response.ok){say((data.error||'AI is unavailable.')+' Use the manual form below.');return}
    setDrafts(data.drafts);say('Review these AI suggestions. Check every field before applying.')
