@@ -7,7 +7,8 @@
     "test": "tsx --test engine.test.mjs catalog.test.mjs optimizer.test.mjs intake.test.mjs reports.test.mjs",
     "dev": "next dev",
     "build": "next build --webpack",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint app catalog.test.mjs engine.test.mjs intake.test.mjs optimizer.test.mjs reports.test.mjs"
   },
   "keywords": [],
   "author": "",
@@ -23,6 +24,8 @@
     "typescript": "^5.9.3"
   },
   "devDependencies": {
+    "@typescript-eslint/parser": "^8.76.0",
+    "eslint": "^9.39.5",
     "tsx": "^4.23.16"
   }
 }
