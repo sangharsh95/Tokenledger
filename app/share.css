@@ -1,0 +1,12 @@
+.sharebox{background:#fff;color:#15372f;border-radius:16px;padding:20px;margin-top:26px;overflow-wrap:anywhere}
+.sharebox p,.sharebox details,.sharebox a,.sharebox small{color:#245a49;margin:12px 0}
+.sharebox label,.sharebox a{display:block;margin-top:14px}
+.sharebox label.toggle{display:flex}
+.sharebox button{background:#145a45;color:white;width:100%;margin:12px 0}
+.sharebox summary{font-weight:bold}
+.sharebox [role=status]{font-size:14px}
+.sharebox input:read-only{color:#13362c}
+.publicReport{max-width:840px;overflow-wrap:anywhere}
+.publicReport article>div{padding:7px 0;border-top:1px solid #dfebe5}
+.publicReport aside h2{font-size:clamp(22px,5vw,42px)}
+.publicReport header{gap:12px;flex-wrap:wrap}

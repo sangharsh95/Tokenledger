@@ -1,4 +1,6 @@
 'use client'
+import ShareReport from './ShareReport'
+import './share.css'
 import IntakePanel from './IntakePanel'
 import './intake.css'
 import {useEffect,useState} from 'react'
@@ -98,6 +100,6 @@ export default function Home(){
         <p>{saved>1000?'Explore a Meterline capacity review after validating these estimates.':saved<50?'Limited savings. Check again when prices change.':'Compare the shortlisted models on real prompts before switching.'}</p>
       </section>:<p>Complete the highlighted fields to see savings.</p>}
       <details><summary>Assumptions and limits</summary>Task ratings are provisional. Check quality and context limits before switching. Routing assumes 30% routine traffic as a conservative trial, only when enabled on balanced workloads. Batch jobs are removed before caching. We assume an 80% hit rate on repeated prefixes of at least 4,096 tokens and charge remaining writes at published or standard input rates. Storage and routing overhead are excluded. Commitment is hypothetical and applies to the remaining bill on supported catalog workloads only. Custom and preview inputs are excluded from commitment. Rates dated 15 Dec 2026.</details>
-    </aside></div>
+    {valid&&<ShareReport lines={lines} commit={commit} saved={saved}/>}</aside></div>
   </main>
 }
