@@ -35,3 +35,18 @@ summary{cursor:pointer}
 input:read-only{background:#eef2ef}
 footer{margin-top:14px}
 section,.form label{min-width:0}
+.plan{border-top:1px solid #dce4df;margin-top:18px;padding-top:16px}
+.plan details{color:#185445}
+.plan p{font-size:14px;margin:8px 0}
+.plan h3{margin:15px 0 5px}
+.toggle,.option{display:flex;align-items:center;gap:12px}
+.toggle input{width:19px;height:19px;accent-color:#36a875;flex-shrink:0;margin:0}
+.option{border-top:1px solid #caddd6;justify-content:space-between;padding:10px 0;flex-wrap:wrap}
+.option:first-of-type{margin-top:12px}
+.savings{margin-top:24px;overflow-wrap:anywhere}
+.savings h2{color:#a9f4c3;margin:4px 0}
+.lever{margin-top:14px;font-size:14px}
+.lever strong{float:right;letter-spacing:0;font-size:14px}
+.lever>div{background:#34594e;border-radius:8px;overflow:hidden;height:6px;margin-top:5px;clear:both}
+.lever>div>div{background:#8ce2ad;height:100%}
+aside{position:static}

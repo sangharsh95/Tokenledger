@@ -1,6 +1,6 @@
 ## Day 1 — 2026-12-15
 
-**Hours worked:** [6 hour]
+**Hours worked:** [2 hour]
 
 **Shipped today:** Set up the Next.js and TypeScript
 project with AI assistance. Implemented the workload
@@ -21,7 +21,7 @@ task-specific quality tiers.
 
 ## Day 2 — YYYY-MM-DD
 
-**Hours worked:** [4-5 hours]
+**Hours worked:** [2.5 hours]
 
 **Shipped today:** Integrated the multi-provider
 pricing catalog, automatic model pricing, quality
@@ -38,3 +38,25 @@ by installing tsx and updating the test script.
 
 **Tomorrow:** Implement the cost optimization
 engine, model recommendations and savings calculations.
+
+## Day 3 — 2026-12-16
+
+**Hours worked:** [3 hours]
+
+**Shipped today:** Implemented and tested the cost
+optimization engine with model recommendations,
+prompt caching, batch processing, intelligent routing,
+commitment discounts and savings visualization.
+
+**Learned:** Understood how optimization strategies
+interact and why discounts must be applied sequentially
+to prevent double-counting.
+
+**Stuck on:** Encountered a PowerShell archive
+extraction error caused by incorrect environment
+variable expansion. Resolved it using the correct
+Windows Command Prompt syntax.
+
+**Tomorrow:** Implement AI-powered natural language
+workload extraction with schema validation, error
+handling and manual fallback.
